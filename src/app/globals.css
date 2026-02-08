@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0A;
+  --foreground: #F5F5F5;
+  --red-glow: rgba(220, 38, 38, 0.3);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #DC2626 #1A1A1A;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #1A1A1A;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #DC2626;
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #EF4444;
+}
+
+body {
+  @apply bg-brand-black text-gray-100;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(220, 38, 38, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(220, 38, 38, 0.05) 0%, transparent 50%);
+}
+
+input, textarea, select {
+  @apply text-gray-100 border-brand-border placeholder-brand-gray bg-brand-card;
+  @apply focus:ring-2 focus:ring-brand-red focus:border-brand-red;
+  @apply transition-all duration-200;
+}
+
+button {
+  @apply transition-all duration-200;
+}
+
+.glass-effect {
+  background: rgba(26, 26, 26, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.red-glow {
+  box-shadow: 0 0 20px rgba(220, 38, 38, 0.3);
+}
+
+.red-glow-strong {
+  box-shadow: 0 0 30px rgba(220, 38, 38, 0.5);
+}
+
+.card-hover {
+  @apply hover:bg-brand-card-hover hover:border-brand-red;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.smooth-corners {
+  border-radius: 1rem;
+}
+
+.gradient-red {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%);
+}
+
+.text-gradient-red {
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
